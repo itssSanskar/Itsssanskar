@@ -49,7 +49,7 @@ Aurelion is my second startup. Under it I've started two ventures, **PitchConnec
 
 #### Also shipped
 
-| | | |
+| Project | Role | What it is |
 | :-- | :-- | :-- |
 | **[Fieldz](https://www.fieldz.in)** | <sub>Freelance</sub> | A platform connecting sports venues, events, tournaments, coaches and more |
 | **[NextMileHolidays](https://www.nextmileholidays.com)** | <sub>Client</sub> | Website for a travel business |
@@ -145,7 +145,7 @@ learning: [books, podcasts & talks, courses, conversations]
 <summary><b>Toolkit</b></summary>
 <br>
 
-| | |
+| Area | Tools and craft |
 | :-- | :-- |
 | **Design** | UI/UX · product design · visual identity · graphics · motion graphics & animation · creative coding |
 | **Build** | React · JavaScript · Flutter · Dart · SQL · Supabase · Laravel · MySQL · Bootstrap |
@@ -157,7 +157,7 @@ learning: [books, podcasts & talks, courses, conversations]
 
 ## Path
 
-| | |
+| Year | Milestone |
 | :-- | :-- |
 | **2026** | Founded **Aurelion Flowcore Technologies** and started two ventures, PitchConnect and Stangate |
 | **2026** | Internship at Sukashi Heavy Enterprises, where I designed and launched their business website |
@@ -220,7 +220,6 @@ learning: [books, podcasts & talks, courses, conversations]
 <p align="center"><samp>
   <a href="mailto:sanskarbansal93@gmail.com">email</a> ·
   <a href="https://www.linkedin.com/in/sanskarbansal93">linkedin</a> ·
-  <a href="https://twitter.com/sanskarbansal93">x</a> ·
   <a href="https://instagram.com/sanskarbansxl">instagram</a> ·
   <a href="https://linkedin.com/company/aurelionflowcoretechnologies">aurelion&nbsp;on&nbsp;linkedin</a> ·
   <a href="https://instagram.com/aurelionflowcore">aurelion&nbsp;on&nbsp;instagram</a>
