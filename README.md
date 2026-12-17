@@ -86,9 +86,8 @@ I'm Sanskar, founder of **[Aurelion Flowcore Technologies](https://aurelion.busi
   <img alt="Contribution graph being eaten by a pastel snake" src="https://raw.githubusercontent.com/itssSanskar/Itsssanskar/output/snake-light.svg" width="100%">
 </picture>
 
-<br>
-
 <p align="center">
+  <br>
   <b>Got something that should exist?</b><br><br>
   <a href="https://github.com/itssSanskar/Itsssanskar/issues/new?template=project-brief.yml"><img alt="Start a project" src="assets/btn-brief.svg" height="44"></a>
 </p>
