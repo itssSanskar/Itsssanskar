@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="152" height="52" viewBox="0 0 152 52" role="img" aria-label="linkedin">
+<title>linkedin</title>
+<style>
+@font-face{font-family:'DM Sans';font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAATIABAAAAAACRAAAARsAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbgUoccgZgP1NUQVRaAFQRCAqEMIM6CxgAATYCJAMsBCAFhHgHIAwHG2wHyAQCvs76eq87GXSG7mQgJiMthAyWwEk3yNkPIqeN//x+s4In02iPRu/8A375iD9Ek8nWTUqyULaqngZtC6EspL7V2iYnajvBSkOGPp6sRQAmjJhUuUDRuQF3HePvexJHDrKmrqUP3vaR0ztpFnVh+IPRnjx2aqeaoOVARfYk8/HkVCTWGELdPwZ2ExRcDo5zrxdIjLhdQzANnLOLgnKNGEnJw8IOmQSqAv8WGaEEr2vkSQuDQCiL/HQ5g3VQrY6lulcfHUuzdZCOpY+1NvTp1RyBGIYr0JP2rtF2J5jj+kTjFfhpX5VN8gpch1wrBySa8wvEMHJEJgaSxd7MKvTmlevb2+s5jE6n8sX7R6D8Iwp02HZXuFNeYXWdUOiARYHp79OQXd3T5gp3mDV+wnThgZg4faRdhCOxEIwRnboUEegiFvSc8D0M7SoiEA3IQIpDMeoMRKWKTGg/paIzlonY6cRiXmcME5ncesL1o+uAa69rn2sv2xAsCoTLhQ8jLZUGx7yodI94S/4OmnSSwqKkf1moapBvgmpS3VQ1xKQZvNRRXgbTyLUOh1jy7p227m26oqme/cTuKw/6rXv+TixxPPNc++QNi98+XfDOWxYvDjQJr6OvPNc+uEF/svj8U23d4wht/5s3mqLJYWuviSXXtXVXWXyl/ajXoP7aADHWZNBULR4qWl9x9oiO9FSWGMfPIYdv+M/UXtlypanI0GTArNXaq8tnNbdWzOysqS3ombg8bNWL2d41fHP3rceMpDtma2qq2XonKeGNxZqSZrHeIVdrmV5VNb21vWr2tJrW5i5reVe9Z1jknl4B+veZloM+2VHJv3THx/tcWPuZtXl4KrXOVU5bWdxPZvNPcfE/mc0/YXOucrLeEXDj60POyMkhtX+9WPUC24tVL7A5Z3n0ZGKf3NLKvrlpoxtjVwaXZeZb2j9K8aKiJLwmPKImPLImIrwGmYAKGPGsQwWwAQ/lJeT/A2E8/t1vR4b7lP3rrig/aAO+mKN35y+dzal3PXz/g+pQXr0CIRkLSvClDLgevl+pOmRiWdBkOLVyEzlyEDnCnwKhYYsL0pZLJpb4+aMA2RmMwY0Rn4dNQVBOK96cKTOqh245LSxM4C0CmcRdmJhCGl8wlVAeMAMlbIwZmTiberwpwOYj3AklhXlgIvqA79FpEUg1BLNwTHjGIrSPoBdddDCSThqZrn1lZyKjySaPbqbT/wXj45nAqb2HGQhwnWm8Opex49LpD0+jhEwymcZophIIVqeRIbKqnQy6mMp4MmmnjhZqaKX3OWenkY6NLn1xDP0Yy1Th73bRiU4eGWSRRR6ljGcc0zn0r6cxmCwyKCaDXLIYelRK19X6ps3XU0877dRTeuZwvsUxsWqt2s0cOEEUBjo5ZOHj1OnDhKP1c/MeTOWDSYxltPCilRlMZwICmDs6CbPqeCa6izMYRQajHwlGADY2nlXHMg4RIHp+JmPoIL1HyR9KwTzTtZ+c39v8BeFacU7dAAAA) format('woff2');}
+@keyframes nudge{0%,70%,100%{transform:translate(0,0)}80%{transform:translate(3px,-3px)}}
+.arrow{animation:nudge 3.2s ease-in-out 0.7s infinite}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
+</style>
+<defs></defs>
+<rect x="1" y="1" width="150" height="50" rx="25.0" fill="#BDE0FE"/>
+<rect x="1" y="1" width="150" height="50" rx="25.0" fill="none" stroke="#2B2840" stroke-opacity=".08" stroke-width="2"/>
+<text x="24" y="33" font-family="'DM Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="18" fill="#2B2840">linkedin</text>
+<g class="arrow"><path d="M109.9 33L121.9 21M112.9 21H121.9V30" fill="none" stroke="#2B2840" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
