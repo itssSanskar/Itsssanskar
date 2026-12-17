@@ -217,12 +217,12 @@ learning: [books, podcasts & talks, courses, conversations]
 </tr>
 </table>
 
+<!-- Placeholder links: replace each href="#" below with the real LinkedIn and X URLs. -->
 <p align="center"><samp>
   <a href="mailto:sanskarbansal93@gmail.com">email</a> ·
-  <a href="https://www.linkedin.com/in/sanskarbansal93">linkedin</a> ·
-  <a href="https://instagram.com/sanskarbansxl">instagram</a> ·
-  <a href="https://linkedin.com/company/aurelionflowcoretechnologies">aurelion&nbsp;on&nbsp;linkedin</a> ·
-  <a href="https://instagram.com/aurelionflowcore">aurelion&nbsp;on&nbsp;instagram</a>
+  <a href="#">linkedin</a> ·
+  <a href="#">x</a> ·
+  <a href="#">aurelion&nbsp;on&nbsp;linkedin</a>
 </samp></p>
 
 <p align="center"><sub>Always open for new opportunities.</sub></p>
