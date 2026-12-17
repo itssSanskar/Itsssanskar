@@ -1,0 +1,65 @@
+name: Project brief
+description: Tell me what you're building. Issues here are public, so keep anything confidential for aurelion.business/connect.
+title: "Brief: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Thanks for reaching out.** This brief is **public**: anyone can read it. For anything confidential, use [aurelion.business/connect](https://aurelion.business/connect) instead.
+
+        **What to expect:** a reply within 24 hours with sharp follow-up questions → a 30-min intro call → a written proposal and kickoff within 24 hours of the call → ship in 1–2 weeks, depending on scope.
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      placeholder: You or your company
+    validations:
+      required: true
+  - type: dropdown
+    id: project-type
+    attributes:
+      label: Project type
+      options:
+        - Brand identity
+        - Website
+        - Product design
+        - Startup MVP
+        - Strategy / Consulting
+        - Open source or side-project collaboration
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: plan
+    attributes:
+      label: Plan
+      description: "See [pricing](https://aurelion.business/pricing). Optional."
+      options:
+        - Basic
+        - Pro
+        - Elite
+        - Scale
+        - Enterprise
+        - Not sure yet
+  - type: dropdown
+    id: timeline
+    attributes:
+      label: Expected timeline
+      options:
+        - ASAP (within a week)
+        - 1–2 weeks
+        - 2–4 weeks
+        - 1–3 months
+        - Just exploring
+  - type: textarea
+    id: building
+    attributes:
+      label: What are you building?
+      description: Goals, audience, links, anything that helps.
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: Best way to reach you
+      description: Optional. This issue is public, so leave it blank and I'll reply here if you prefer.
