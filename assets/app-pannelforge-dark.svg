@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="200" height="240" viewBox="0 0 200 240" role="img" aria-label="Pannelforge (inkthe.space), side">
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="250" viewBox="0 0 200 250" role="img" aria-label="Pannelforge (inkthe.space), side">
 <title>Pannelforge (inkthe.space), side</title>
 <style>
 @font-face{font-family:'Bricolage Grotesque';font-weight:800;src:url(data:font/woff2;base64,d09GMgABAAAAAAQIABAAAAAAB+AAAAOtAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbfBwoBmA/U1RBVFYARBEICoI0ghQLCgABNgIkAxAEIAWGIAcgDAcboAbIBB7ou8pX1TVcq0+JV2CggRbsOWMmgPQXf2b7h/sZrwAHFiU4pb3/+636LaIuKgCPB3RRKXCGB0z3tGbFnjeXhlAxpv0IIBYnCY1yBTfud7KeUmR7Z/848bMuY577UM/w/4qeGd/yPHYILKwVDuwISYqaHUmu98WFrEeigfk/FpOwkRDFLeOtJ+Nqj+IoTTIoPjZzyMpBTceaJCPyJKBvYyLOoFQ0mMoYq0UpCf67NaYftYz3j/I8On7txtW/QR0W51dQQSbKiyXpxGWBdhCmrrpPQC4srmx95vJNXiMoJGJTIGiInOv5JGOtuSgcmt7HokjBixoUMfk7ZS6ACDdrqSiKewUW4tIw/vq4XZ/5k/mAeTUCT9Ee0yShGwwBClvDB2z2cKoVdPS/hFL23DSlT1gSlDvOEntyROyJibJ78srr7rrrLrHnTmfk5ptTJ297LSb6xjPsvvv222/PmhIx0Y/Eng+dThET/eSTT9j98cfOcUuMitGcYkI8+u6DYs9Ln8VEPzl2/M43nZHH2X3HIzExOGV7yb/Wf2/wNJ7QuO/9urLyuvryMu+h3H9uvn9DcupSatwrb36qDUTqMtb68tfljv32U4/Gkw9vv6jlv+bqO5qv2HZtsz+vp/aoUxoGO0ORiuBfD198w8X4u0bC51lSJtVI3gnfjq2pLhlKX7Sfv/uXnNzT1mSHMpOMHYe7gPfw4tbKN6744MyE+v/smvY7q/JVXN9Nmye//+asP8yK1U2WTeogYO02A2Dfg30t55oVq3OWTZ1mp5eUvIAOeS4d4nLS+C5KryKAjTna53oyp7F47qXXqxwi9LI46AW1wtBL4oVfrzEoMlerx3oLk7yot1JNRBdPJeNDBGRSz/WCWIpRfkUsFx2cfd/sQh+DnVhM+fZ/Y5AFlpnDxSwllLOIQQebMVjGRSsLzOJlihBeDIJM4eNSwJDBkCeF8ACjOiuStuK7rTAuXqGWIopYwcMyA0krFPrQLIVRrwpQxBCd9NP6GD3RxroI4KOLZS4Z/GgrLBHGx4l5SZMcl/E+usA8OiUUUkwxJdQRwI9hgH9khVMpppAaCimjjEK8/K83Us3xBCimlBp8lFCDn9MRzk4L4/QzSl1+ilEKEAZstCw20q0tvbeNBRbZAmX7TzqlefeWojNOELIs2DgsFNPoQaEWwvQCJYNX0DmGRAoQelgL46YQPTpHkQVMmiVEAmQrhezgLRThzsJ17P/Ya14tFpq6HxfmgfvVOQAA) format('woff2');}
@@ -16,6 +16,6 @@
 <rect x="133" y="6" width="53" height="26" rx="13" fill="#F4F1FF"/>
 <text x="159.5" y="23.5" font-family="'DM Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="11.5" fill="#15121F" text-anchor="middle" letter-spacing="1.5">SIDE</text>
 </g>
-<text x="100" y="208" font-family="'DM Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="19" fill="#F4F1FF" text-anchor="middle">Pannelforge</text>
-<text x="100" y="231" font-family="'DM Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="500" font-size="14.5" fill="#A49FBD" text-anchor="middle">inkthe.space</text>
+<text x="100" y="212" font-family="'DM Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="22" fill="#F4F1FF" text-anchor="middle">Pannelforge</text>
+<text x="100" y="240" font-family="'DM Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="500" font-size="17" fill="#A49FBD" text-anchor="middle">inkthe.space</text>
 </svg>

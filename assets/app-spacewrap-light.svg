@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="200" height="240" viewBox="0 0 200 240" role="img" aria-label="Spacewrap (buildthe.space), side">
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="250" viewBox="0 0 200 250" role="img" aria-label="Spacewrap (buildthe.space), side">
 <title>Spacewrap (buildthe.space), side</title>
 <style>
 @font-face{font-family:'Bricolage Grotesque';font-weight:800;src:url(data:font/woff2;base64,d09GMgABAAAAAAQ8ABAAAAAACBAAAAPjAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbfBwoBmA/U1RBVFYARBEICoJkgj8LCgABNgIkAxAEIAWGIAcgDAcbywbIBB743Kz3kwBtU5maZ8wQq6lQUUjHZV0cVvW2fi0/3M94BTiwKMGpbO//5Vv1W2RfJuDxgC4qBc7wQP1s493vXH7myxARcRWtCCCczChilA7w4f4wNmBHKq+sbydybkRfgBPlH91e0TQ74V0gRAKVskIoIQijRMUQJNLY9WY2ICGnllATQbpNsltPshVuYpMgBiKdNXOTkRplDcOIdI7UDdSdZMQgdlEgK6lGg6JIwN8tk/+opL2+lZfQ2C3fsvoPKGfERS3II62RLgtJI8IFhogw7tC4A2lxybfvn8t3j+tTQkLs9kzpwnMpgxiMbc6IUFnrx4yIZVzVI1T/FskLKMLHYhwK1r6CFGypjd3t015agj8HHwieq6Aboz3BIFG9wYwAx1j2AlcyLMqB6c1/qaKEpLnXdBiilNEIQ3jPOeKoei5HOq+58d577xVH7wk757bb4jrvfFM99+3nOXLfXXfdlTxyTiAQWNd1/ct+9dx3HxRHnwm43wgEAuLo55+r5/r9a9uPPvDMG2HnvHUXR572ux73+/0c+ewzdVDtUfvUHrVP7Q/rDesut/1n/O/mscIdhcc/ynM48/KdjvHTaf/e9tDGmLjluIjX3wnIDefkJa6byFif1vb7zzUytRHFnsQ66/Y623nmrVdWpuzYduKl2IT+krinU4dSG3bsqHQXFPTstnd37bWVdG+7cEv69rQMbVPJdbFJF1TG3X1XX0rTdmttTkFx71Eb5x2Ouqv44rjmi19suzi+4OLbD0d9V31+bNn5ADBlLy89dI0wDUXl/x8iy38g8XVE3a3plT98O/xn0LW627BbOdW1FqnjzUyZfQ0XBF2r84bdg8LmLynSxVRIl7BZXiac7we/WcGDifkpMpfJPAYjeWAqmJTF4X1N3NQI5wodaoQjxSTEMo0iabXyW2ygk1fERrI5RxSJm/Y2AUnkQywIx4rSgmNhCAU7NTUkVgkhHGO3id9oZBEv84wwhw0nS+hUsAcdLyOUssgc43QxzTg6U3QxAaMnIZ0mJk0zJgxo+ELax8Rnjn6xj1wsWPAxhjeAkHyYOTSH2fQqDxaaqKSe0t84ZtY/gocJqvDCqONoPpZZYYKdvoydQK/eRxdZQMOGGStWbOThYRI9AXzERx9WzORgxoEDM+P4611ksx0PVuzkMIGNHCYZUDg7JbRTTyt5/jit5GFFsJGXNtJSVVpzGYsssVfK9j9p2H0329FoZ0qyLNrYTJwZHFOhElbGF8Zkug+NLaNIHqZ/FlcYxawemMeSgibNMT0K4NY4nU7fi4VRF9atW7cjeB0tlDc+JYInH1LOBw==) format('woff2');}
@@ -16,6 +16,6 @@
 <rect x="133" y="6" width="53" height="26" rx="13" fill="#2B2840"/>
 <text x="159.5" y="23.5" font-family="'DM Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="11.5" fill="#FFFFFF" text-anchor="middle" letter-spacing="1.5">SIDE</text>
 </g>
-<text x="100" y="208" font-family="'DM Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="19" fill="#2B2840" text-anchor="middle">Spacewrap</text>
-<text x="100" y="231" font-family="'DM Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="500" font-size="14.5" fill="#6F6A86" text-anchor="middle">buildthe.space</text>
+<text x="100" y="212" font-family="'DM Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="22" fill="#2B2840" text-anchor="middle">Spacewrap</text>
+<text x="100" y="240" font-family="'DM Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="500" font-size="17" fill="#6F6A86" text-anchor="middle">buildthe.space</text>
 </svg>

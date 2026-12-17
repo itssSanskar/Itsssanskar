@@ -38,12 +38,12 @@ I'm Sanskar, founder of **[Aurelion Flowcore Technologies](https://aurelion.busi
 </picture>
 
 <p align="center">
-  <a href="https://linkwith.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-stangate-dark.svg"><img alt="Stangate, live at linkwith.in" src="assets/app-stangate-light.svg" width="120"></picture></a>
-  <a href="https://pitchconnect.cc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-pitchconnect-dark.svg"><img alt="PitchConnect, live at pitchconnect.cc" src="assets/app-pitchconnect-light.svg" width="120"></picture></a>
-  <a href="https://roami.space"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-travelbuddy-dark.svg"><img alt="TravelBuddy, live at roami.space" src="assets/app-travelbuddy-light.svg" width="120"></picture></a>
-  <a href="https://aurelion.business"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-urbanlearn-dark.svg"><img alt="UrbanLearn, in testing" src="assets/app-urbanlearn-light.svg" width="120"></picture></a>
-  <a href="https://www.buildthe.space"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-spacewrap-dark.svg"><img alt="Spacewrap, a side project at buildthe.space" src="assets/app-spacewrap-light.svg" width="120"></picture></a>
-  <a href="https://www.inkthe.space"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-pannelforge-dark.svg"><img alt="Pannelforge, a side project at inkthe.space" src="assets/app-pannelforge-light.svg" width="120"></picture></a>
+  <a href="https://linkwith.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-stangate-dark.svg"><img alt="Stangate, live at linkwith.in" src="assets/app-stangate-light.svg" width="112"></picture></a>
+  <a href="https://pitchconnect.cc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-pitchconnect-dark.svg"><img alt="PitchConnect, live at pitchconnect.cc" src="assets/app-pitchconnect-light.svg" width="112"></picture></a>
+  <a href="https://roami.space"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-travelbuddy-dark.svg"><img alt="TravelBuddy, live at roami.space" src="assets/app-travelbuddy-light.svg" width="112"></picture></a>
+  <a href="https://aurelion.business"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-urbanlearn-dark.svg"><img alt="UrbanLearn, in testing" src="assets/app-urbanlearn-light.svg" width="112"></picture></a>
+  <a href="https://www.buildthe.space"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-spacewrap-dark.svg"><img alt="Spacewrap, a side project at buildthe.space" src="assets/app-spacewrap-light.svg" width="112"></picture></a>
+  <a href="https://www.inkthe.space"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-pannelforge-dark.svg"><img alt="Pannelforge, a side project at inkthe.space" src="assets/app-pannelforge-light.svg" width="112"></picture></a>
 </p>
 
 - **[Stangate](https://linkwith.in)**: an AI-driven presence page. React 18 + Supabase.
@@ -85,6 +85,8 @@ I'm Sanskar, founder of **[Aurelion Flowcore Technologies](https://aurelion.busi
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itssSanskar/Itsssanskar/output/snake-dark.svg">
   <img alt="Contribution graph being eaten by a pastel snake" src="https://raw.githubusercontent.com/itssSanskar/Itsssanskar/output/snake-light.svg" width="100%">
 </picture>
+
+<br>
 
 <p align="center">
   <b>Got something that should exist?</b><br><br>

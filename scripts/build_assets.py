@@ -275,11 +275,11 @@ def hero(theme: str) -> str:
     b.append(f'<rect width="{W}" height="{H}" fill="none" stroke="{t["line"]}" stroke-width="3" rx="{RX}"/></g>')
 
     # role pill
-    pw = width(ROLE, 13, "S", 700, 2.5) + 58
-    b.append(f'<rect x="68" y="52" width="{round(pw)}" height="38" rx="19" fill="{t["glass"]}" '
+    pw = width(ROLE, 15, "S", 700, 2.5) + 58
+    b.append(f'<rect x="68" y="50" width="{round(pw)}" height="42" rx="21" fill="{t["glass"]}" '
              f'fill-opacity="{t["glassOp"]}" stroke="{t["line"]}"/>')
     b.append(f'<circle class="pulse" cx="92" cy="71" r="5" fill="{t["accent"]["mint"]}"/><circle cx="92" cy="71" r="5" fill="{t["accent"]["mint"]}"/>')
-    b.append(svg.text(108, 76, ROLE, "S", 700, 13, t["ink"], ls=2.5))
+    b.append(svg.text(108, 76.5, ROLE, "S", 700, 15, t["ink"], ls=2.5))
 
     # name
     b.append(svg.text(64, 228, NAME, "D", 800, 118, t["ink"], ls=-4))
@@ -294,22 +294,22 @@ def hero(theme: str) -> str:
         b.append(f'<g class="w w{i}" style="animation-delay:{i * 3}s">'
                  f'<rect x="{round(px)}" y="{ly - 46}" width="{round(ww)}" height="62" rx="18" fill="{PASTEL[col]}"/>'
                  + svg.text(px + 22, ly, word, "D", 600, size, ON_PASTEL, ls=-1) + "</g>")
-    b.append(svg.text(70, 378, SUBLINE, "S", 500, 21, t["muted"]))
+    b.append(svg.text(70, 380, SUBLINE, "S", 500, 24, t["muted"]))
 
     # stickers
     (n1, l1, c1), (n2, l2, c2), (n3, l3, c3) = STICKERS
     b.append(f'<g transform="translate(1010,62)"><g class="bob" style="--r:-7deg" filter="url(#soft)">'
              f'<rect width="190" height="104" rx="22" fill="{PASTEL[c1]}"/>'
              + svg.text(95, 56, n1, "D", 800, 46, ON_PASTEL, "middle", ls=-1)
-             + svg.text(95, 84, l1, "S", 700, 14, ON_PASTEL, "middle") + "</g></g>")
+             + svg.text(95, 86, l1, "S", 700, 16, ON_PASTEL, "middle") + "</g></g>")
     b.append(f'<g transform="translate(1096,186)"><g class="bob" style="--r:6deg;animation-delay:-1.6s" filter="url(#soft)">'
              f'<circle cx="68" cy="68" r="68" fill="{PASTEL[c2]}"/>'
              + svg.text(68, 74, n2, "D", 800, 42, ON_PASTEL, "middle", ls=-1)
-             + svg.text(68, 100, l2, "S", 700, 14, ON_PASTEL, "middle") + "</g></g>")
+             + svg.text(68, 102, l2, "S", 700, 16, ON_PASTEL, "middle") + "</g></g>")
     star = sparkle(80, 80, 80, PASTEL[c3])
     b.append(f'<g transform="translate(936,266)"><g class="bob" style="--r:-4deg;animation-delay:-3.1s" filter="url(#soft)">'
              f'{star}' + svg.text(80, 84, n3, "D", 800, 24, ON_PASTEL, "middle")
-             + svg.text(80, 104, l3, "S", 700, 12, ON_PASTEL, "middle") + "</g></g>")
+             + svg.text(80, 106, l3, "S", 700, 14, ON_PASTEL, "middle") + "</g></g>")
     b.append(f'<g class="spin">{sparkle(905, 120, 18, t["accent"]["lav"])}</g>')
     b.append(f'<g class="spin" style="animation-duration:12s">{sparkle(1238, 150, 11, t["accent"]["rose"])}</g>')
     return svg.render()
@@ -422,7 +422,7 @@ def neofetch(theme: str, frames: list[list[str]]) -> str:
 def app_icon(app, theme: str, i: int) -> str:
     slug, mono, name, cap, badge, (c1, c2) = app
     t = THEMES[theme]
-    W, H = 200, 240
+    W, H = 200, 250
     svg = Svg(W, H, f"{name} ({cap}), {badge.lower()}")
     svg.defs += [
         f'<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{PASTEL[c1]}"/>'
@@ -443,8 +443,8 @@ def app_icon(app, theme: str, i: int) -> str:
     b.append(f'<rect x="{round(186 - bw)}" y="6" width="{round(bw)}" height="26" rx="13" fill="{t["chip"]}"/>')
     b.append(svg.text(186 - bw / 2, 23.5, badge, "S", 700, 11.5, t["chipInk"], "middle", ls=1.5))
     b.append("</g>")
-    b.append(svg.text(100, 208, name, "S", 700, 19, t["ink"], "middle"))
-    b.append(svg.text(100, 231, cap, "S", 500, 14.5, t["muted"], "middle"))
+    b.append(svg.text(100, 212, name, "S", 700, 22, t["ink"], "middle"))
+    b.append(svg.text(100, 240, cap, "S", 500, 17, t["muted"], "middle"))
     return svg.render()
 
 
@@ -454,10 +454,10 @@ def app_icon(app, theme: str, i: int) -> str:
 
 def path_svg(theme: str) -> str:
     t = THEMES[theme]
-    W, H = 1280, 470
-    xs = [110, 322, 534, 746, 958, 1170]
-    ys = [300 if i % 2 == 0 else 170 for i in range(len(PATH))]
-    pts = [(30, 330)] + list(zip(xs, ys)) + [(1250, 140)]
+    W, H = 1280, 490
+    xs = [112, 323, 534, 745, 956, 1167]
+    ys = [300 if i % 2 == 0 else 180 for i in range(len(PATH))]
+    pts = [(30, 330)] + list(zip(xs, ys)) + [(1250, 150)]
     d = f"M{pts[0][0]} {pts[0][1]}"
     for k in range(len(pts) - 1):  # Catmull-Rom to Bezier
         p0, p1, p2 = pts[max(k - 1, 0)], pts[k], pts[k + 1]
@@ -486,14 +486,17 @@ def path_svg(theme: str) -> str:
         b.append(f'<g class="{"next" if last else "pop"}" style="animation-delay:{i * 0.4}s">{node}'
                  + svg.text(x, y + 8, label, "D", 800, 22, t["ink"], "middle") + "</g>")
         up = y < 250
-        chip_y = 34 if up else 344
+        chip_y = 30 if up else 344
+        lines = wrap(sub, 204, 18)
+        half = max([width(title, 27, "D", 700, -0.5)] + [width(ln, 18, "S", 500) for ln in lines]) / 2
+        x = min(max(x, half + 10), W - half - 10)  # keep the label inside the canvas
         lv = "NEXT" if last else f"LV.{i + 1}  ·  {year}"
-        cw = width(lv, 12, "S", 700, 1.5) + 26
-        b.append(f'<rect x="{round(x - cw / 2)}" y="{chip_y}" width="{round(cw)}" height="26" rx="13" fill="{PASTEL[col]}"/>')
-        b.append(svg.text(x, chip_y + 17.5, lv, "S", 700, 12, ON_PASTEL, "middle", ls=1.5))
-        b.append(svg.text(x, chip_y + 56, title, "D", 700, 22, t["ink"], "middle", ls=-0.5))
-        for k, line in enumerate(wrap(sub, 196, 15)):
-            b.append(svg.text(x, chip_y + 80 + k * 20, line, "S", 500, 15, t["muted"], "middle"))
+        cw = width(lv, 14, "S", 700, 1.5) + 30
+        b.append(f'<rect x="{round(x - cw / 2)}" y="{chip_y}" width="{round(cw)}" height="30" rx="15" fill="{PASTEL[col]}"/>')
+        b.append(svg.text(x, chip_y + 20.5, lv, "S", 700, 14, ON_PASTEL, "middle", ls=1.5))
+        b.append(svg.text(x, chip_y + 62, title, "D", 700, 27, t["ink"], "middle", ls=-0.5))
+        for k, line in enumerate(lines):
+            b.append(svg.text(x, chip_y + 88 + k * 22, line, "S", 500, 18, t["muted"], "middle"))
     return svg.render()
 
 
