@@ -1,0 +1,38 @@
+# Draws the contribution graph as a snake in the README's pastel colours and
+# publishes the SVGs to the `output` branch, which the README links to.
+# Uses Platane/snk: https://github.com/Platane/snk
+
+name: snake
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # daily
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: snake
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?color_snake=#F28DB2&color_dots=#F1EEF6,#FFF1A8,#B5EAD7,#BDE0FE,#C9B8FF
+            dist/snake-dark.svg?color_snake=#FFC8DD&color_dots=#1F1B2C,#FFF1A8,#B5EAD7,#BDE0FE,#C9B8FF
+
+      - uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

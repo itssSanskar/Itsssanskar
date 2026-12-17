@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="52" viewBox="0 0 136 52" role="img" aria-label="x.com">
+<title>x.com</title>
+<style>
+@font-face{font-family:'DM Sans';font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAARoABAAAAAACDwAAAQMAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhgbgUYcKAZgP1NUQVRaAFwRCAqDQIMBCxAAATYCJAMcBCAFhHgHIAwHG9kGyAQe+PeyPzdJmSmdgkqF2YLYHSzkv30AGft+TXVYRWY8offJ3vEL8VfRwArR2AiT2CKqa4WuqlEV3nfRzQqiF1NL60AI834EYKJQREryGbYR/jVXYshCqq5t7sR9ccy6jDvKQ+LXomdhat0yzlB0dgUJ5/I8rjllwOqtlKBorC6hGeE1CRlHz2hJsknEgzMx4zkfR0NCw18LvjuF8Tmy8TknZYkB2OKIM3lDioPg9j5So3QvDiPSIakXaFqfEcNkifQQ5R28mV6B1nT8Rp3ZXMeFaGyQP/z/aTYg/yryNDgtquJP6V7BNAJjLzsjZ+S7/LkUpJVVyybhDOtnZq3CBTFnHVsUwUhE4Y8jMhKSCMFFICMrPK1xCOSF7xBIwoK3iqt2XxTqyZ2Gxx3RSGOCJVbYMND541eNz4w3jfONs8YZ4wiyM3TUhGHgIcgphzdQrTscvxPA0wpaRLJ+VyiKlujp6W5SHdyUcTcH09ih118XO994Qz38Wpfr+c+7Hnr2VXbcdN1d6uF7bghRX31VldUuccMb6uGn7gta/+m115Bc5Z0Pux568sZ81sizr7Hj1Ve7Dz/zhtj5urX/ymtPqT3dapfoUTu7XLtFZ9eh+8XOB9TD97Hj3pp7T97bWODQ6ECu2myrqrQ1t1babdXNY7unvHqP79ofHz0erqdF+//+SHDwRS/2HPfq3jON/ud6Vx1La1J23C2ffcudfam5ek9OykRD1D7/kh8ytYhrkkz7/UuMrAiPa5JMpKv163Td3mLW7Ra9vmGdrttbW3W7Ra+3RpnDKzMzwysqIrU14RWZmeGVZnxu/efWf05tuJYN15689Z9b/zm54To2XMc2Je7dyMh342LejYx8F2Cy31OE4/6Tr14y4lHym7Msf8lqfLhRW10/d0NWnfHU/18qr8svvySCBj8jL+yA8dT/+5TXJ1erkxRMjTRClnwdujROllSMD98w9i/JwIs5MYkTozjo8fOs4s7127TiktuuFFFugbvwdUs4C5NbJoUP3QqBPOl2oIhjbkf82eByJw89TDgTSJLbBRPhO562U8KXW/F3B2PCVQnJ3oN2VlhijGUasGZaF5ljgkxyWMVKD1PMMcNsS+Yz3AGgrGGRbBNT13XW+y0UkU46FiZYxwBkFtIg310kjRXWMUM6ZmppppoWOnx2WkhFZyXvnaSbKdaBta6wjEYOaWSQQQ7FzDCNVSL/3MIAGaRRSBrZZDBkK6nlFm1O+2rqMGOmjmLP4nqBHaUqY6tsHA6PQk0jiwx87BqdzB7WfJfXsE7W5pliAtxbiQ0rswjg3uEEzNgMcy2zMf4ZAiW4gsEqM4JNMY0IED2dziRLpJ5R4ocuWh41zpH1N+m+Uxh7b1SOAgAA) format('woff2');}
+@keyframes nudge{0%,70%,100%{transform:translate(0,0)}80%{transform:translate(3px,-3px)}}
+.arrow{animation:nudge 3.2s ease-in-out 1.0499999999999998s infinite}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
+</style>
+<defs></defs>
+<rect x="1" y="1" width="134" height="50" rx="25.0" fill="#FFC8DD"/>
+<rect x="1" y="1" width="134" height="50" rx="25.0" fill="none" stroke="#2B2840" stroke-opacity=".08" stroke-width="2"/>
+<text x="24" y="33" font-family="'DM Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="18" fill="#2B2840">x.com</text>
+<g class="arrow"><path d="M93.7 33L105.7 21M96.7 21H105.7V30" fill="none" stroke="#2B2840" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

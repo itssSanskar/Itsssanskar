@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="52" viewBox="0 0 130 52" role="img" aria-label="email">
+<title>email</title>
+<style>
+@font-face{font-family:'DM Sans';font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAATEABAAAAAACQgAAARqAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbgTIccgZgP1NUQVRaAFQRCAqERINXCxYAATYCJAMoBCAFhHgHIAwHG20HyAQe+G9bf+4w1Aw2W+CuI0YDZmF0YDS86I3E1xV/UfEl/sdaqyei8Q7x3tm36x/zn26uIR7xtHOlMYTCEdWTeglkQo5csm1xSGSOflKdjQAsCLrEDQp0/KAeA4/y8xXiyUKqrm3uJnRpwr+Cu5AbKj+MaYszGyuYQtGuKyNhQrBERatdOk4zMgY0sNEFzwaMyyDjwkjPgOQFIt8uCOnqsNhkM4POgmZ8M33lYI2Go6qzW8PRVDmo4eiujKPdnU3qVpRtCXj10urUkiL52BgZpgFMw7LUKD25oIIUkPppS5NfRoySJVzYsnfcVYHWxN24rq2tjmvRWNZ9vvU66P4WeRpcgArif+lJwho7J9BNPIPVfX060uqa72RhghO8c35hRsz7J5aEDQkH2zFAwJKwE2mxAu0W4cxEoLqFFQycdTtMUZqzIlNBlpM7SkZjghnmWYZCSVmW/hj8Pnht8Krg5cHLoZemGhHBIGGEFNdq1VVsvbP13XtmtvAktZaUXyJk2RGWKFtkOcWi6kPkyRC9pSfw8cdi3yefqOq++x9XAm9GKzd88om6+dFHSEqvuPTWR1/s23zinnvsQgk8eCt7b3toQkL9z+3da7WIkOvfVwKvPgt773tL3XzDrl754YeqTpVGA0+Lfc+om0+x98n0lapelVWd2iPu+UTdfO2pXb44SjndvueVwKv3quaxjv9RzZPnPdlYoG/U85Na3pGcWJ3qdNaMJtWfluC+JC6xouNATUnrdFpZndeVP+Ap2Aht5obPTogWXtv+d5Vk4Y1ZsUdad+0mW232V1T4W9oqTvRVtzStVpau1im7oi/rjNK+czmuDsvcnfLzWkJC2KOBTyubxtKo+f/I/56S+B9jY3+MT/gxNvZHPP8f+R/Pu0feBX/FCYoHX2tqduID3/zMowMZuZ6+nPSpBsfh7SW/ZWoxd6RajqBsMCsm7GrKimzVNnu1LbrabqtGSnwCRQPmWmkOHuA16fHHcYkwPP6RmjQWVvKPSaf7vqr4+Unamn/SPVl1wde2vpc/1r3/QOQLKF3vTekJvrZ1WP74wjwUFMlGjdRIjjRIlogkT6h4bI/urn5+uly4VBubxsg4ehbSBR4K5e6wUzbzyVuFo0oQKqxVEiZhqdKRzudVMjt5tUpPEWdXGdjOiZWh5OFpIkzsJLXKjIU9pnDWHcKKg2yvsmFBIfvTeG0nqywzwQoN+JlgiXmmyCSHNfz0PbVBL3OE2nKoQYtBDR/lk5kpt/oP9lGECxc+pthAaMk+nG1uu4STVTbw4qKNWpqppoWuKaf6yMDDKj9zml5m2Gh93VVW0MjBiRs3ORTjZRY/BX+1jyHcOCnESTZuRli1a7xbW9Z7e+poo406iidW/BXY6FUfXuOk7UggjGhk4YYnp9HNXGlt6sF2NujIAjNMtZ5ZyXH4mQMAdaWTIWMv8+rM45jEydSZoASb1b2EZ5gFBICu72KaZTJylPINFcQ1g1eS9Y+b/qgIHrpXPgs=) format('woff2');}
+@keyframes nudge{0%,70%,100%{transform:translate(0,0)}80%{transform:translate(3px,-3px)}}
+.arrow{animation:nudge 3.2s ease-in-out 0.35s infinite}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
+</style>
+<defs></defs>
+<rect x="1" y="1" width="128" height="50" rx="25.0" fill="#FFD3B6"/>
+<rect x="1" y="1" width="128" height="50" rx="25.0" fill="none" stroke="#2B2840" stroke-opacity=".08" stroke-width="2"/>
+<text x="24" y="33" font-family="'DM Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="18" fill="#2B2840">email</text>
+<g class="arrow"><path d="M88.1 33L100.1 21M91.1 21H100.1V30" fill="none" stroke="#2B2840" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
